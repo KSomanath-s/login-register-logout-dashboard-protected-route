@@ -22,6 +22,11 @@ const Register = () => {
     }
 
     const handleUser = () => {
+        if(!email || !password){
+            alert("Please enter email and password")
+            return;
+        }
+
         dispatch(registerUser({ email, password }))
         console.log(email, password)
         alert("User Registered");

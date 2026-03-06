@@ -21,6 +21,10 @@ const Login = () => {
         setPassworld(e.target.value)
     }
     const hanldeLogin = () => {
+        if(!email || !password){
+            alert("Please Enter Email and Password");
+            return;
+        }
         dispatch(loginUser({ email, password }))
     }
     const togglePassword = () => {
